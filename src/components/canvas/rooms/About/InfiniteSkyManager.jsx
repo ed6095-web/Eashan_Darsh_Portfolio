@@ -351,7 +351,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/RubikScribble-Regular.ttf"
             >
-                TOMASZ SZMAJDA
+                EASHAN DARSH
             </Text>
 
             {/* Subtitle - Brand (spreads right) */}
@@ -364,7 +364,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/CabinSketch-Regular.ttf"
             >
-                (ITOM)
+                (FULL STACK DEVELOPER)
             </Text>
 
             {/* Avatar on cloud - floating + spreads up-left */}
