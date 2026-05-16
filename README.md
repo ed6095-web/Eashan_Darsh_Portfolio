@@ -90,7 +90,7 @@ All PRs improving the shader physics, 3D math logic, or component memoization ru
 
 - 🌐 GitHub: [github.com/ed6095-web](https://github.com/ed6095-web)
 - 💼 LinkedIn: [linkedin.com/in/eashandarsh](https://www.linkedin.com/in/eashandarsh/)
-- 📸 Instagram: [@er.eashan_darsh](https://www.instagram.com/er.eashan_darsh/)
+- 📸 Instagram: [@eashan_darsh](https://www.instagram.com/eashan_darsh/)
 - 📧 Email: eashandarsh77@gmail.com
 
 ---
