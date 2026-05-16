@@ -1,4 +1,4 @@
-# 🎨 ITom Dev | Interactive 3D WebGL Portfolio
+# 🎨 Eashan Darsh | Interactive 3D WebGL Portfolio
 
 <div align="center">
   <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" alt="React" />
@@ -10,7 +10,7 @@
 
 <br/>
 
-Welcome to the open-source repository of **Tomasz "ITom" Szmajda's** interactive 3D Web Developer portfolio. This project pushes the limits of modern web technologies by blending spatial WebGL computing, complex React ecosystems, and highly optimized frontend engineering.
+Welcome to the open-source repository of **Eashan Darsh's** interactive 3D Web Developer portfolio. This project pushes the limits of modern web technologies by blending spatial WebGL computing, complex React ecosystems, and highly optimized full-stack engineering.
 
 > [!NOTE]
 > Ensure hardware acceleration is enabled in your browser settings to experience the smooth 60 FPS high-tier rendering of this application.
@@ -21,8 +21,8 @@ This application is strictly optimized for cross-device operability, achieving z
 
 1. **Invisible Semantic SEO Fallback:** Bypasses WebGL canvas SEO limitations via strategic `sr-only-seo` indexing DOM injections, rendering fully visible semantic trees to native search-engine crawlers without mounting heavy bundles.
 2. **Asynchronous Shader Compilation:** Enforces `gl.compileAsync` during the Preloading phase inside a hidden `RoomWarmup` Suspense boundary. This allows Three.js to pre-compile complex materials asynchronously without blocking the main React update thread.
-3. **Baked Global Tinting & Lighing Extraction:** Replaced real-time WebGL shadow maps and infinite light rays with baked-in global textures (`apply_global_tint.js`), dropping the GPU compute overhead entirely while maintaining visual depth.
-4. **DOM Mutation Bypassing:** Critical animation properties (like SVG preloader states tracking 130+ concurrent HTTP texture requests) write directly to the `ref.current.style`, intentionally bypassing React’s `setState` render cycles to conserve CPU.
+3. **Baked Global Tinting & Lighting Extraction:** Replaced real-time WebGL shadow maps and infinite light rays with baked-in global textures, dropping the GPU compute overhead entirely while maintaining visual depth.
+4. **DOM Mutation Bypassing:** Critical animation properties write directly to `ref.current.style`, intentionally bypassing React's `setState` render cycles to conserve CPU.
 5. **Adaptive Device Tiering:** Auto-detects `navigator.deviceMemory`, hardware concurrency, and viewport sizes to scale WebGL resolutions (`dpr`), antialiasing algorithms, and texture loading strictness on the fly.
 
 ---
@@ -56,8 +56,8 @@ To run this application natively on your local machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ITomPoland/portfolio-itom.git
-   cd portfolio-itom
+   git clone https://github.com/ed6095-web/Eashan_Darsh_Portfolio.git
+   cd Eashan_Darsh_Portfolio
    ```
 
 2. **Install dependencies:**
@@ -76,7 +76,7 @@ To run this application natively on your local machine:
 
 ## 🤝 Contributing & Feedback
 
-All PRs improving the shader physics, 3D math logic, or component memoization runtimes are welcome. Please refer to our new `.github` Issue and Pull Request templates when submitting!
+All PRs improving the shader physics, 3D math logic, or component memoization runtimes are welcome. Please refer to the Issue and Pull Request templates when submitting!
 
 1. Fork the Project
 2. Create your Feature Branch (`git checkout -b feature/AmazingRoom`)
@@ -86,4 +86,13 @@ All PRs improving the shader physics, 3D math logic, or component memoization ru
 
 ---
 
-*Designed and Developed by [Tomasz Szmajda (ITom Dev)](https://itomdev.com).*
+## 📬 Contact
+
+- 🌐 GitHub: [github.com/ed6095-web](https://github.com/ed6095-web)
+- 💼 LinkedIn: [linkedin.com/in/eashandarsh](https://www.linkedin.com/in/eashandarsh/)
+- 📸 Instagram: [@er.eashan_darsh](https://www.instagram.com/er.eashan_darsh/)
+- 📧 Email: eashandarsh77@gmail.com
+
+---
+
+*Designed and Developed by [Eashan Darsh](https://github.com/ed6095-web).*
